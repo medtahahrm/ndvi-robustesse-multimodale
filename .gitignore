@@ -1,0 +1,15 @@
+# Environnements et dépendances (recréés avec requirements.txt / npm install)
+.venv/
+venv/
+outils/node_modules/
+__pycache__/
+.ipynb_checkpoints/
+
+# Données intermédiaires et modèles (recalculés par le notebook)
+data/processed/
+data/synthetique/
+outputs/synthetique/
+outputs/modeles/
+
+# Fichiers temporaires Office
+~$*

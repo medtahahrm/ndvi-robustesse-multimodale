@@ -1,0 +1,202 @@
+[
+ [
+  1,
+  "1. Introduction générale",
+  3
+ ],
+ [
+  1,
+  "2. Contexte et problématique scientifique",
+  3
+ ],
+ [
+  1,
+  "3. État de l'art sur la fusion multimodale",
+  4
+ ],
+ [
+  2,
+  "3.1 Télédétection optique et radar",
+  4
+ ],
+ [
+  2,
+  "3.2 Principes de la fusion multimodale",
+  4
+ ],
+ [
+  2,
+  "3.3 Données et modalités manquantes",
+  4
+ ],
+ [
+  1,
+  "4. Présentation des données et des modalités",
+  5
+ ],
+ [
+  2,
+  "4.1 Zone et période d'étude",
+  5
+ ],
+ [
+  2,
+  "4.2 Les trois modalités",
+  5
+ ],
+ [
+  2,
+  "4.3 Variable cible",
+  5
+ ],
+ [
+  2,
+  "4.4 Accès aux données",
+  6
+ ],
+ [
+  1,
+  "5. Méthodologie et architecture du modèle",
+  6
+ ],
+ [
+  2,
+  "5.1 Démarche générale",
+  6
+ ],
+ [
+  2,
+  "5.2 Architecture : fusion précoce",
+  6
+ ],
+ [
+  2,
+  "5.3 Modèles comparés",
+  6
+ ],
+ [
+  2,
+  "5.4 Protocole d'évaluation et métriques",
+  6
+ ],
+ [
+  1,
+  "6. Préparation du jeu de données",
+  7
+ ],
+ [
+  2,
+  "6.1 Harmonisation temporelle et spatiale",
+  7
+ ],
+ [
+  2,
+  "6.2 Nettoyage et variables dérivées",
+  7
+ ],
+ [
+  2,
+  "6.3 Masques de disponibilité",
+  7
+ ],
+ [
+  2,
+  "6.4 Disponibilité naturelle",
+  7
+ ],
+ [
+  2,
+  "6.5 Découpage entraînement / validation / test",
+  8
+ ],
+ [
+  1,
+  "7. Construction du modèle de référence",
+  8
+ ],
+ [
+  2,
+  "7.1 Importance des modalités",
+  9
+ ],
+ [
+  1,
+  "8. Simulation des données manquantes",
+  9
+ ],
+ [
+  1,
+  "9. Résultats expérimentaux et comparaison",
+  10
+ ],
+ [
+  2,
+  "9.1 Impact des données manquantes (Axe 4)",
+  10
+ ],
+ [
+  2,
+  "9.2 Modèle « surpris » ou modèle « spécialisé »",
+  13
+ ],
+ [
+  2,
+  "9.3 Stratégies d'amélioration de la robustesse (Axe 5)",
+  13
+ ],
+ [
+  1,
+  "10. Discussion et limites",
+  15
+ ],
+ [
+  2,
+  "10.1 Réponses aux questions de recherche",
+  15
+ ],
+ [
+  2,
+  "10.2 Pourquoi les masques aident peu ici",
+  15
+ ],
+ [
+  2,
+  "10.3 Limites",
+  16
+ ],
+ [
+  1,
+  "11. Conclusion et perspectives",
+  16
+ ],
+ [
+  1,
+  "12. Références bibliographiques",
+  16
+ ],
+ [
+  1,
+  "13. Annexes techniques",
+  18
+ ],
+ [
+  2,
+  "A. Organisation du code et reproduction",
+  18
+ ],
+ [
+  2,
+  "B. Liste des variables",
+  18
+ ],
+ [
+  2,
+  "C. Réglage du Random Forest sur la validation",
+  18
+ ],
+ [
+  2,
+  "D. Figures complémentaires",
+  19
+ ]
+]

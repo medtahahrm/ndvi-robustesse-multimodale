@@ -1,0 +1,282 @@
+{
+ "ref": {
+  "HGB": {
+   "RMSE": 0.0304,
+   "R2": 0.935
+  },
+  "MLP": {
+   "RMSE": 0.0321,
+   "R2": 0.927
+  },
+  "RF": {
+   "RMSE": 0.0286,
+   "R2": 0.942
+  },
+  "climatologie": {
+   "RMSE": 0.1137,
+   "R2": 0.084
+  },
+  "linéaire": {
+   "RMSE": 0.0307,
+   "R2": 0.933
+  },
+  "persistance": {
+   "RMSE": 0.0322,
+   "R2": 0.927
+  }
+ },
+ "ax4": {
+  "A": {
+   "RMSE": 0.0286,
+   "R2": 0.9421,
+   "degr": 0.0
+  },
+  "B20": {
+   "RMSE": 0.1068,
+   "R2": 0.1925,
+   "degr": 273.4
+  },
+  "B40": {
+   "RMSE": 0.0928,
+   "R2": 0.3896,
+   "degr": 224.7
+  },
+  "B60": {
+   "RMSE": 0.0772,
+   "R2": 0.5773,
+   "degr": 170.1
+  },
+  "B80": {
+   "RMSE": 0.0581,
+   "R2": 0.7609,
+   "degr": 103.2
+  },
+  "C": {
+   "RMSE": 0.1183,
+   "R2": 0.0093,
+   "degr": 313.7
+  },
+  "D": {
+   "RMSE": 0.0285,
+   "R2": 0.9423,
+   "degr": -0.2
+  },
+  "E": {
+   "RMSE": 0.0297,
+   "R2": 0.9374,
+   "degr": 4.0
+  },
+  "F1": {
+   "RMSE": 0.12,
+   "R2": -0.02,
+   "degr": 319.8
+  },
+  "F2": {
+   "RMSE": 0.1181,
+   "R2": 0.0123,
+   "degr": 313.1
+  },
+  "F3": {
+   "RMSE": 0.0301,
+   "R2": 0.936,
+   "degr": 5.2
+  },
+  "R20": {
+   "RMSE": 0.0286,
+   "R2": 0.9421,
+   "degr": 0.0
+  },
+  "R40": {
+   "RMSE": 0.0286,
+   "R2": 0.9419,
+   "degr": 0.2
+  },
+  "R60": {
+   "RMSE": 0.0287,
+   "R2": 0.9418,
+   "degr": 0.2
+  },
+  "R80": {
+   "RMSE": 0.0286,
+   "R2": 0.942,
+   "degr": 0.1
+  },
+  "V1": {
+   "RMSE": 0.0427,
+   "R2": 0.8711,
+   "degr": 49.2
+  },
+  "V2": {
+   "RMSE": 0.0287,
+   "R2": 0.9419,
+   "degr": 0.2
+  }
+ },
+ "ax5": {
+  "A": {
+   "HGB natif+masques": 0.031,
+   "MLP augmenté": 0.0333,
+   "MLP augmenté+masques": 0.0333,
+   "MLP complet": 0.0321,
+   "RF augmenté": 0.0295,
+   "RF augmenté+masques": 0.0288,
+   "RF complet": 0.0286
+  },
+  "B20": {
+   "HGB natif+masques": 0.0858,
+   "MLP augmenté": 0.0834,
+   "MLP augmenté+masques": 0.0875,
+   "MLP complet": 0.1095,
+   "RF augmenté": 0.083,
+   "RF augmenté+masques": 0.0837,
+   "RF complet": 0.1068
+  },
+  "B40": {
+   "HGB natif+masques": 0.0681,
+   "MLP augmenté": 0.0678,
+   "MLP augmenté+masques": 0.0698,
+   "MLP complet": 0.0964,
+   "RF augmenté": 0.066,
+   "RF augmenté+masques": 0.0661,
+   "RF complet": 0.0928
+  },
+  "B60": {
+   "HGB natif+masques": 0.0526,
+   "MLP augmenté": 0.0536,
+   "MLP augmenté+masques": 0.0541,
+   "MLP complet": 0.0813,
+   "RF augmenté": 0.0512,
+   "RF augmenté+masques": 0.0508,
+   "RF complet": 0.0772
+  },
+  "B80": {
+   "HGB natif+masques": 0.0394,
+   "MLP augmenté": 0.0411,
+   "MLP augmenté+masques": 0.0409,
+   "MLP complet": 0.0621,
+   "RF augmenté": 0.038,
+   "RF augmenté+masques": 0.0371,
+   "RF complet": 0.0581
+  },
+  "C": {
+   "HGB natif+masques": 0.1011,
+   "MLP augmenté": 0.0983,
+   "MLP augmenté+masques": 0.1026,
+   "MLP complet": 0.1202,
+   "RF augmenté": 0.098,
+   "RF augmenté+masques": 0.0991,
+   "RF complet": 0.1183
+  },
+  "D": {
+   "HGB natif+masques": 0.0311,
+   "MLP augmenté": 0.031,
+   "MLP augmenté+masques": 0.0308,
+   "MLP complet": 0.0311,
+   "RF augmenté": 0.0291,
+   "RF augmenté+masques": 0.0287,
+   "RF complet": 0.0285
+  },
+  "E": {
+   "HGB natif+masques": 0.032,
+   "MLP augmenté": 0.0324,
+   "MLP augmenté+masques": 0.0317,
+   "MLP complet": 0.0343,
+   "RF augmenté": 0.0304,
+   "RF augmenté+masques": 0.0297,
+   "RF complet": 0.0297
+  },
+  "F1": {
+   "HGB natif+masques": 0.1155,
+   "MLP augmenté": 0.1165,
+   "MLP augmenté+masques": 0.1182,
+   "MLP complet": 0.1213,
+   "RF augmenté": 0.1169,
+   "RF augmenté+masques": 0.1179,
+   "RF complet": 0.12
+  },
+  "F2": {
+   "HGB natif+masques": 0.1025,
+   "MLP augmenté": 0.0999,
+   "MLP augmenté+masques": 0.1017,
+   "MLP complet": 0.1194,
+   "RF augmenté": 0.1007,
+   "RF augmenté+masques": 0.1014,
+   "RF complet": 0.1181
+  },
+  "F3": {
+   "HGB natif+masques": 0.0321,
+   "MLP augmenté": 0.0303,
+   "MLP augmenté+masques": 0.0295,
+   "MLP complet": 0.033,
+   "RF augmenté": 0.0299,
+   "RF augmenté+masques": 0.0295,
+   "RF complet": 0.0301
+  },
+  "R20": {
+   "HGB natif+masques": 0.0311,
+   "MLP augmenté": 0.0314,
+   "MLP augmenté+masques": 0.0312,
+   "MLP complet": 0.0318,
+   "RF augmenté": 0.0291,
+   "RF augmenté+masques": 0.0288,
+   "RF complet": 0.0286
+  },
+  "R40": {
+   "HGB natif+masques": 0.0311,
+   "MLP augmenté": 0.032,
+   "MLP augmenté+masques": 0.0316,
+   "MLP complet": 0.0323,
+   "RF augmenté": 0.0293,
+   "RF augmenté+masques": 0.0288,
+   "RF complet": 0.0286
+  },
+  "R60": {
+   "HGB natif+masques": 0.0311,
+   "MLP augmenté": 0.0325,
+   "MLP augmenté+masques": 0.032,
+   "MLP complet": 0.0326,
+   "RF augmenté": 0.0294,
+   "RF augmenté+masques": 0.0288,
+   "RF complet": 0.0287
+  },
+  "R80": {
+   "HGB natif+masques": 0.0311,
+   "MLP augmenté": 0.0331,
+   "MLP augmenté+masques": 0.0326,
+   "MLP complet": 0.0324,
+   "RF augmenté": 0.0294,
+   "RF augmenté+masques": 0.0288,
+   "RF complet": 0.0286
+  },
+  "V1": {
+   "HGB natif+masques": 0.0354,
+   "MLP augmenté": 0.0509,
+   "MLP augmenté+masques": 0.0401,
+   "MLP complet": 0.0442,
+   "RF augmenté": 0.0374,
+   "RF augmenté+masques": 0.0384,
+   "RF complet": 0.0427
+  },
+  "V2": {
+   "HGB natif+masques": 0.0313,
+   "MLP augmenté": 0.0335,
+   "MLP augmenté+masques": 0.0353,
+   "MLP complet": 0.0386,
+   "RF augmenté": 0.0294,
+   "RF augmenté+masques": 0.0289,
+   "RF complet": 0.0287
+  }
+ },
+ "spe": {
+  "A": 0.0286,
+  "C": 0.099,
+  "D": 0.0284,
+  "E": 0.0292,
+  "F1": 0.115,
+  "F2": 0.1008,
+  "F3": 0.03,
+  "V1": 0.0287,
+  "V2": 0.0285
+ },
+ "clim": 0.1137
+}
